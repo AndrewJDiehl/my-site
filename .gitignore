@@ -14,6 +14,7 @@
 !.env.example
 
 # misc
+.vscode
 .DS_Store
 *.pem
 npm-debug.log*
